@@ -18,6 +18,7 @@
 
 ### Technical Program Committee
 
+- Hiroaki Anada — Meiji Gakuin University, Japan
 - Chia-Mei Chen — National Sun Yat-sen University, Taiwan
 - Yu-Chi Chen — National Taipei University of Technology, Taiwan
 - Po-Wen Chi — National Taiwan Normal University, Taiwan
