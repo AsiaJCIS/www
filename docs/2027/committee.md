@@ -36,6 +36,7 @@
 - Nai-Wei Lo — National Taiwan University of Science and Technology, Taiwan
 - Daisuke Makita — National Institute of Information and Communications Technology, Japan
 - Tomohiro Morikawa — University of Hyogo, Japan
+- Toru Nakamura — Tokyo City University, Japan
 - Masaya Sato — Okayama Prefectural University, Japan
 - Chin-Yu Sun — National Taipei University of Technology, Taiwan
 - Rui Tanabe — Juntendo University, Japan
