@@ -63,3 +63,4 @@ See the [Committee](committee.md) page for the full list of chairs and committee
 
 - [WikiCFP](http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202719)
 - [EasyChair Smart CFP](https://easychair.org/cfp/AsiaJCIS2027)
+- [IACR Calendar of Events](https://iacr.org/events/)

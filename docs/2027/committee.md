@@ -22,6 +22,7 @@
 - Chia-Mei Chen — National Sun Yat-sen University, Taiwan
 - Yu-Chi Chen — National Taipei University of Technology, Taiwan
 - Po-Wen Chi — National Taiwan Normal University, Taiwan
+- Daeseon Choi — Soongsil University, Korea
 - Chao-Lung Chou — Feng Chia University, Taiwan
 - Yun-Hsin Chuang — National Cheng Kung University, Taiwan
 - Keita Emura — Kanazawa University, Japan
@@ -30,14 +31,25 @@
 - Chun-Ying Huang — National Yang Ming Chiao Tung University, Taiwan
 - Jheng-Jia Huang — National Taiwan University of Science and Technology, Taiwan
 - Ren-Junn Hwang — Tamkang University, Taiwan
+- Heeseok Kim — Korea University, Korea
+- Huy Kang Kim — Korea University, Korea
+- Hwankuk Kim — Kookmin University, Korea
+- Hyoungshick Kim — Sungkyunkwan University, Korea
+- Sungmin Kim — Sungshin Women's University, Korea
 - Chung-Wei Kuo — Feng Chia University, Taiwan
 - Wen-Chung Kuo — National Yunlin University of Science and Technology, Taiwan
 - Chin-Feng Lee — Chaoyang University of Technology, Taiwan
+- Jaegeun Lee — Privacy Insight Lab., Korea
+- Taejin Lee — Gachon University, Korea
 - Nai-Wei Lo — National Taiwan University of Science and Technology, Taiwan
 - Daisuke Makita — National Institute of Information and Communications Technology, Japan
 - Tomohiro Morikawa — University of Hyogo, Japan
 - Toru Nakamura — Tokyo City University, Japan
+- Cheoljun Park — Kyung Hee University, Korea
+- Kyung-Hyune Rhee — Pukyong National University, Korea
+- Heejun Roh — Inha University, Korea
 - Masaya Sato — Okayama Prefectural University, Japan
+- Boyeon Song — Korea Institute of Science and Technology Information (KISTI), Korea
 - Chin-Yu Sun — National Taipei University of Technology, Taiwan
 - Rui Tanabe — Juntendo University, Japan
 - Yuya Tarutani — Osaka University, Japan
@@ -49,9 +61,11 @@
 - Akira Yamada — University of Hyogo, Japan
 - Naoto Yanai — Panasonic Holdings Corporation, Japan
 - Cheng-Hsing Yang — National Pingtung University, Taiwan
+- Yongjin Yeom — Kookmin University, Korea
+- Myungkeun Yoon — Kookmin University, Korea
 
 !!! note
-    The Technical Program Committee is being finalized. The members from China and Korea will be added once they are confirmed by the program co-chairs.
+    The Technical Program Committee is being finalized. The members from China will be added once they are confirmed by the program co-chairs.
 
 ### Publication Co-Chairs
 
