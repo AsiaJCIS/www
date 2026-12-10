@@ -32,7 +32,6 @@
 - Jheng-Jia Huang — National Taiwan University of Science and Technology, Taiwan
 - Ren-Junn Hwang — Tamkang University, Taiwan
 - Heeseok Kim — Korea University, Korea
-- Huy Kang Kim — Korea University, Korea
 - Hwankuk Kim — Kookmin University, Korea
 - Hyoungshick Kim — Sungkyunkwan University, Korea
 - Sungmin Kim — Sungshin Women's University, Korea
@@ -70,7 +69,6 @@
 ### Publication Co-Chairs
 
 - Yujue Wang — Hangzhou Innovation Institute, Beihang University, China
-- Huy Kang Kim — Korea University, Korea
 - Tung-Tso Tsai — National Taiwan Ocean University, Taiwan
 - Daisuke Makita — National Institute of Information and Communications Technology, Japan
 
