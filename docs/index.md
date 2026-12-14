@@ -9,7 +9,7 @@ The **Asia Joint Conference on Information Security (AsiaJCIS)** is one of the p
 ### [AsiaJCIS 2027 - The 22nd Asia Joint Conference on Information Security](2027/index.md)
 
 **Host:** Juntendo University, Japan
-**Date:** August 3–4, 2027
+**Date:** August 18–19, 2027
 
 ---
 

@@ -4,7 +4,7 @@
 
 ## The 22nd Asia Joint Conference on Information Security (AsiaJCIS 2027)
 
-Juntendo University, Japan · August 3–4, 2027
+Juntendo University, Japan · August 18–19, 2027
 
 The 22nd Asia Joint Conference on Information Security (AsiaJCIS 2027) will be held at Juntendo University, Japan. This conference focuses on the technical and practical aspects of security applications and will serve as a forum to present new results from the academic research community and the industry. Original papers are solicited for submission to AsiaJCIS. In addition, several distinguished security experts will be invited to give technical talks.
 
@@ -40,10 +40,10 @@ Submissions that ignore these guidelines may be rejected without review.
 | Paper Submission Deadline | Friday, April 16, 2027 (AoE) |
 | Notification of Acceptance | May 28, 2027 |
 | Camera-Ready Deadline | Friday, June 18, 2027 (AoE) |
-| Conference Dates | August 3–4, 2027 |
+| Conference Dates | August 18–19, 2027 |
 
 !!! note "Note"
-    All deadlines are 23:59 AoE (Anywhere on Earth). Submission-related deadlines are tentative and may be adjusted; the conference dates (August 3–4, 2027) are confirmed.
+    All deadlines are 23:59 AoE (Anywhere on Earth). Submission-related deadlines are tentative and may be adjusted; the conference dates (August 18–19, 2027) are confirmed.
 
 ### Submission Site
 

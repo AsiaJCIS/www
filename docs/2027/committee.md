@@ -70,6 +70,7 @@
 
 - Yujue Wang — Hangzhou Innovation Institute, Beihang University, China
 - Tung-Tso Tsai — National Taiwan Ocean University, Taiwan
+- Jun Lee — Korea Institute of Science and Technology Information (KISTI), Korea
 - Daisuke Makita — National Institute of Information and Communications Technology, Japan
 
 ### Local Organization Chair

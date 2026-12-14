@@ -45,7 +45,7 @@ The bay area is known for **fresh seafood and sushi**, and Japan's casual *izaka
 
 ### Good to Know
 
-- **Season:** the conference is in early August. Tokyo summers are warm and humid, so light clothing is recommended. It is also the season of summer festivals (*matsuri*) and fireworks.
+- **Season:** the conference is in mid-August. Tokyo summers are warm and humid, so light clothing is recommended. It is also the season of summer festivals (*matsuri*) and fireworks.
 - **Getting around:** trains are frequent and signposted in English; a rechargeable IC card (Suica / PASMO / Welcome Suica) makes travel easy.
 - **Hotels:** there are many hotels around Maihama and Shin-Urayasu, from business hotels to bayside resorts (see the [Accommodation](accommodation.md) page).
 
