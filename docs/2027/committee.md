@@ -12,6 +12,7 @@
 ### Program Co-Chairs
 
 - Changsong Yang — Guilin University of Electronic Technology, China
+- Zhixin Zeng — Guilin University of Electronic Technology, China
 - Hyunwoo Choi — Sungshin Women's University, Korea
 - Yun-Hsin Chuang — National Cheng Kung University, Taiwan
 - Akira Yamada — University of Hyogo, Japan
@@ -19,16 +20,20 @@
 ### Technical Program Committee
 
 - Hiroaki Anada — Meiji Gakuin University, Japan
+- Ya-Nan Cao — Guilin University of Electronic Technology, China
 - Chia-Mei Chen — National Sun Yat-sen University, Taiwan
 - Yu-Chi Chen — National Taipei University of Technology, Taiwan
+- Hongyuan Cheng — Linyi University, China
 - Po-Wen Chi — National Taiwan Normal University, Taiwan
 - Daeseon Choi — Soongsil University, Korea
 - Chao-Lung Chou — Feng Chia University, Taiwan
 - Yun-Hsin Chuang — National Cheng Kung University, Taiwan
 - Keita Emura — Kanazawa University, Japan
+- Yongzhong He — Beijing Jiaotong University, China
 - Hsu-Chun Hsiao — National Taiwan University, Taiwan
 - Cheng-Ta Huang — Yuan Ze University, Taiwan
 - Chun-Ying Huang — National Yang Ming Chiao Tung University, Taiwan
+- Hui Huang — Minnan Normal University, China
 - Jheng-Jia Huang — National Taiwan University of Science and Technology, Taiwan
 - Ren-Junn Hwang — Tamkang University, Taiwan
 - Heeseok Kim — Korea University, Korea
@@ -40,6 +45,11 @@
 - Chin-Feng Lee — Chaoyang University of Technology, Taiwan
 - Jaegeun Lee — Privacy Insight Lab., Korea
 - Taejin Lee — Gachon University, Korea
+- Fagen Li — University of Electronic Science and Technology of China, China
+- Lingchen Li — Guilin University of Electronic Technology, China
+- Hai Liang — Guilin University of Electronic Technology, China
+- Yueling Liu — Guilin University of Electronic Technology, China
+- Zhen Liu — Guilin University of Electronic Technology, China
 - Nai-Wei Lo — National Taiwan University of Science and Technology, Taiwan
 - Daisuke Makita — National Institute of Information and Communications Technology, Japan
 - Tomohiro Morikawa — University of Hyogo, Japan
@@ -49,22 +59,28 @@
 - Heejun Roh — Inha University, Korea
 - Masaya Sato — Okayama Prefectural University, Japan
 - Boyeon Song — Korea Institute of Science and Technology Information (KISTI), Korea
+- Wenxiang Song — Guangdong University of Science and Technology, China
+- Purui Su — Institute of Software, CAS, China
 - Chin-Yu Sun — National Taipei University of Technology, Taiwan
 - Rui Tanabe — Juntendo University, Japan
 - Yuya Tarutani — Osaka University, Japan
 - Tung-Tso Tsai — National Taiwan Ocean University, Taiwan
 - Ming-Hung Wang — National Chung Cheng University, Taiwan
 - Shiuh-Jeng Wang — Central Police University, Taiwan
+- Yujue Wang — Hangzhou Innovation Institute, Beihang University, China
 - Yu-Chih Wei — National Taipei University of Technology, Taiwan
 - Chi-Yao Weng — National Chiayi University, Taiwan
+- Zhiyu Xu — Guangdong University of Science and Technology, China
 - Akira Yamada — University of Hyogo, Japan
 - Naoto Yanai — Panasonic Holdings Corporation, Japan
+- Changsong Yang — Guilin University of Electronic Technology, China
 - Cheng-Hsing Yang — National Pingtung University, Taiwan
 - Yongjin Yeom — Kookmin University, Korea
 - Myungkeun Yoon — Kookmin University, Korea
-
-!!! note
-    The Technical Program Committee is being finalized. The members from China will be added once they are confirmed by the program co-chairs.
+- Xiangyong Zeng — Hubei University, China
+- Zhixin Zeng — Guilin University of Electronic Technology, China
+- Fangguo Zhang — Sun Yat-sen University, China
+- Shubin Zhang — Zhejiang University of Technology, China
 
 ### Publication Co-Chairs
 
