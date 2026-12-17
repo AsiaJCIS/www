@@ -29,7 +29,7 @@ Authors are invited to submit original papers that have not been published and a
 
 **Categories.** The conference has regular papers and short papers. Upon acceptance, the Program Committee decides whether a paper is presented as a regular or a short paper. Posters are solicited separately — see the [Call for Posters](cfp-posters.md).
 
-**Presentation.** At least one author of each accepted paper MUST register and give an oral presentation at the conference. Papers not presented ("no-shows") are removed from the proceedings and announced as no-show papers on the conference site. See [Registration](registration.md).
+**Presentation.** At least one author of each accepted paper MUST register by the author registration deadline and give an oral presentation at the conference. Papers without a registered author may be withdrawn before publication. Papers that are not presented ("no-shows") will be announced on the conference site. See [Registration](registration.md).
 
 Submissions that ignore these guidelines may be rejected without review.
 

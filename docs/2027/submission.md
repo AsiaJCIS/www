@@ -25,7 +25,7 @@ AsiaJCIS 2027 uses **double-blind** review. Submitted manuscripts must be anonym
 ## Review process
 
 - **Type of review:** double-blind. Authors and reviewers do not know each other's identities.
-- **Reviewers per paper:** at least three members of the Technical Program Committee, assigned by the Program Co-Chairs. Reviewers are chosen from countries or regions other than those of the authors. The reviewers and their affiliations are listed on the [Committee](committee.md) page.
+- **Reviewers per paper:** at least three members of the Technical Program Committee, assigned by the Program Co-Chairs. Where possible, reviewers are chosen from countries or regions other than those of the authors. The reviewers and their affiliations are listed on the [Committee](committee.md) page.
 - **Review period:** reviewers have at least one month (April 19 – May 21, 2027, tentative).
 - **Criteria:** originality, technical soundness, significance, clarity, and relevance to the conference topics.
 - **Decisions:** the Program Co-Chairs discuss the reviews and decide collectively. At least two positive reviews are required for acceptance. A paper may be accepted as a regular paper or as a short paper.
@@ -52,7 +52,7 @@ Authors and reviewers are expected to declare conflicts of interest (e.g., recen
 
 ## Presentation requirement
 
-At least one author of each accepted paper must **register** and give an **oral presentation** at the conference. Papers that are not presented ("no-shows") are removed from the proceedings and announced as no-show papers on the conference site. See [Registration](registration.md).
+At least one author of each accepted paper must **register** by the author registration deadline and give an **oral presentation** at the conference. Papers without a registered author may be withdrawn before publication. Papers that are not presented ("no-shows") will be announced on the conference site. See [Registration](registration.md).
 
 ## Camera-ready
 
