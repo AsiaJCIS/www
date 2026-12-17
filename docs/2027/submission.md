@@ -46,7 +46,7 @@ Authors and reviewers are expected to declare conflicts of interest (e.g., recen
 
 ## Publication and proceedings
 
-- **All accepted papers** are published in the **AsiaJCIS 2027 conference proceedings**, an open-access volume of the *EPiC Series in Computing* (EasyChair) with a DOI for each paper — the same route used for AsiaJCIS 2025 and 2026.
+- **All accepted papers** will be published in the **AsiaJCIS 2027 conference proceedings**, in open access and with a DOI for each paper. The publisher will be announced later.
 - Each contribution appears in a **single** proceedings — no paper is published in more than one archival venue.
 - The publication agreement for the final version is handled during the camera-ready process.
 

@@ -51,7 +51,7 @@ Papers must be submitted in PDF format through EasyChair: <https://easychair.org
 
 ### Publication
 
-All accepted papers are published in the **AsiaJCIS 2027 conference proceedings**, an open-access volume of the *EPiC Series in Computing* (EasyChair), with a DOI for each paper — the same route used for AsiaJCIS 2025 and 2026. Each contribution appears in a single proceedings.
+All accepted papers will be published in the **AsiaJCIS 2027 conference proceedings**, in open access and with a DOI for each paper. The publisher will be announced later. Each contribution appears in a single proceedings.
 
 See [Submission Policies and Instructions](submission.md#publication-and-proceedings) for details.
 
