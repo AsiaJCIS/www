@@ -15,6 +15,7 @@
 - Zhixin Zeng — Guilin University of Electronic Technology, China
 - Hyunwoo Choi — Sungshin Women's University, Korea
 - Yun-Hsin Chuang — National Cheng Kung University, Taiwan
+- Hiroaki Kikuchi — Meiji University, Japan
 - Akira Yamada — University of Hyogo, Japan
 
 ### Technical Program Committee
